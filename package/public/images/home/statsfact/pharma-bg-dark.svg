@@ -1,0 +1,29 @@
+<svg width="590" height="590" viewBox="0 0 590 590" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Decorative pharma-themed background (dark) -->
+  <g opacity="0.6" stroke="#2C3337" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Capsule -->
+    <g transform="translate(120,120) rotate(-20 175 175)">
+      <rect x="30" y="130" width="180" height="80" rx="40"/>
+      <line x1="120" y1="130" x2="120" y2="210"/>
+    </g>
+    <!-- Medical cross -->
+    <g transform="translate(340,60) scale(0.9)">
+      <rect x="30" y="80" width="40" height="120" rx="8"/>
+      <rect x="-20" y="130" width="120" height="40" rx="8"/>
+    </g>
+    <!-- Molecule nodes and bonds -->
+    <g opacity="0.7">
+      <circle cx="80" cy="420" r="14"/>
+      <circle cx="160" cy="360" r="10"/>
+      <circle cx="240" cy="420" r="12"/>
+      <circle cx="320" cy="360" r="10"/>
+      <circle cx="400" cy="420" r="14"/>
+      <line x1="94" y1="410" x2="150" y2="370"/>
+      <line x1="170" y1="370" x2="230" y2="410"/>
+      <line x1="254" y1="410" x2="310" y2="370"/>
+      <line x1="330" y1="370" x2="386" y2="410"/>
+    </g>
+    <!-- Hexagon outline -->
+    <polygon points="295,50 380,100 380,200 295,250 210,200 210,100"/>
+  </g>
+</svg>
